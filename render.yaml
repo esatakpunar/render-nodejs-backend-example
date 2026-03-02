@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: render-nodejs-backend-example
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: APP_NAME
+        value: Render Node.js Example
